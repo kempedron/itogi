@@ -1,0 +1,13 @@
+.env*
+*.mp4
+*.mkv
+*.webm
+*.zip
+.agents/
+.aws/
+.codex/
+screenshots/
+examples/
+tests/
+*.md
+deploy-vercel.mjs

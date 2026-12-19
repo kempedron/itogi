@@ -1,0 +1,13 @@
+node_modules
+dist
+.env*
+!.env.example
+.vercel
+.playwright-cli
+*.zip
+
+.next
+next-env.d.ts
+*.tsbuildinfo
+
+*.mp4
